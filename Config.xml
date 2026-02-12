@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<config>
+  <general>
+    <browserbin>D:\ESLite-TestSDK\Chrome\chrome.exe</browserbin>
+    <browser_downloads_folder>D:\ESLite-TestSDK\Downloads\</browser_downloads_folder>
+    <site_dst>
+      <url>http://localhost/ESLiteTest/</url>
+      <login>admin</login>
+      <pswd>Admin@123</pswd>
+    </site_dst>
+    <logging>
+        <logStorage type="htmlfile" level="INFO" outputFolder="D:\ESLite-TestSDK\Test_Results" screenshotActive="true" />
+    </logging>
+  </general>
+  <testing>
+    <Check Name="TestCase"/>
+  </testing>
+</config>
